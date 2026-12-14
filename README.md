@@ -72,7 +72,7 @@ The sector is **moderately concentrated** with a **winner-take-most dynamic** at
 
 ## Open-Source GitHub Projects ⭐
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | <a href="https://github.com/openstack/openstack"><img src="https://img.shields.io/github/stars/openstack/openstack?style=social&label=OpenStack&color=white" alt="OpenStack Stars"/></a> | ![](https://img.shields.io/github/stars/openstack/openstack?style=flat-square&color=gold) | **OpenStack** (Apache 2.0) — The most widely deployed open-source cloud infrastructure software. The 2026.2 "Hibiscus" release adds confidential computing with AMD SEV-SNP and Intel TDX, expanded GPU/vGPU management via Nova and Cyborg, and support for Weka and Lustre parallel filesystems for AI/HPC workloads. **Operational cost**: Requires a team of ~3+ generalists across network, storage, and identity for production deployments. **Best for**: large-scale private and public clouds where self-service, multi-tenancy, and API-driven infrastructure are required. |
 | <a href="https://github.com/ceph/ceph"><img src="https://img.shields.io/github/stars/ceph/ceph?style=social&label=Ceph&color=white" alt="Ceph Stars"/></a> | ![](https://img.shields.io/github/stars/ceph/ceph?style=flat-square&color=gold) | **Ceph** (LGPL-2.1) — Distributed storage system providing object (RADOS Gateway/S3), block, and file storage. The most mature open-source S3-compatible storage with broader API support than alternatives, but **higher operational complexity** and hardware requirements (ceph-mon/ceph-mgr nodes perform well with 64GB RAM, scaling to 128GB when ceph-osd count exceeds hundreds). **Best for**: large-scale cloud storage backends where S3 API parity and stability guarantees are required. |
@@ -90,7 +90,7 @@ The sector is **moderately concentrated** with a **winner-take-most dynamic** at
 | <a href="https://github.com/minio/minio"><img src="https://img.shields.io/github/stars/minio/minio?style=social&label=MinIO&color=white" alt="MinIO Stars"/></a> | ![](https://img.shields.io/github/stars/minio/minio?style=flat-square&color=gold) | **MinIO** (AGPL-3.0) — High-performance, S3-compatible object storage. Kubernetes-native, erasure coding, bit-rot protection, and multi-site replication. The de facto standard for S3 on-prem. |
 | <a href="https://github.com/seaweedfs/seaweedfs"><img src="https://img.shields.io/github/stars/seaweedfs/seaweedfs?style=social&label=SeaweedFS&color=white" alt="SeaweedFS Stars"/></a> | ![](https://img.shields.io/github/stars/seaweedfs/seaweedfs?style=flat-square&color=gold) | **SeaweedFS** (Apache 2.0) — Distributed file system and object store with O(1) disk seek, POSIX mount, S3 API, and multi-dc replication. Simpler than Ceph, scales to billions of files. |
 
-> **Table sorted by GitHub Stars — Descending** ⭐
+> **Table sorted by GitHub_Stars — Descending** ⭐
 
 ### Additional Notable Open-Source Options
 
